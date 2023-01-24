@@ -1,5 +1,3 @@
-Installation guide for first install January 2023
-=================================================
 * Download the files as a zip and extract them in your dev environment or use git to do it.
 * Log into your development environment in the atlassian product
 * Log in to forge using 
@@ -95,3 +93,6 @@ Allow Access after installing
 * `$ yarn add use-sync-external-store@latest`
 * `$ yarn build`
 * `$ (cd ../../; forge deploy)`
+
+### Still no resolution on this.  :(
+* I am trying to google and also reach out to the creator to see if he might be able to assist.
