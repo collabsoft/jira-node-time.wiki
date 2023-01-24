@@ -89,5 +89,9 @@ Allow Access after installing
   * _where JE-13 is the key for one of my epics and obviously App.js:45 is the line number in the static/note-time/src/App,js file_
     ``console.log(`Fetching slice for ${activeEpic}`);``
 
-
-* 
+---
+* After some searching in the code I found the yarn lock showed a "use-sync-external-store" component
+  so I added the latest version
+* `$ yarn add use-sync-external-store@latest`
+* `$ yarn build`
+* `$ (cd ../../; forge deploy)`
