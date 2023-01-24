@@ -96,3 +96,48 @@ Allow Access after installing
 
 ### Still no resolution on this.  :(
 * I am trying to google and also reach out to the creator to see if he might be able to assist.
+
+---
+* I tried some things and saw a bunc
+* switched to npm so I could try more things
+* I tried to install with npm and got a bunch of dependency errors.
+* `$ npm audit fix
+     npm ERR! code ERESOLVE
+     npm ERR! ERESOLVE could not resolve
+     npm ERR!
+     npm ERR! While resolving: @atlaskit/css-reset@6.3.19
+     npm ERR! Found: react@18.2.0
+     npm ERR! node_modules/react
+     npm ERR!   react@"^18.2.0" from the root project
+     npm ERR!   peer react@">=17" from @reactflow/background@11.1.2
+     npm ERR!   node_modules/@reactflow/background
+     npm ERR!     @reactflow/background@"11.1.2" from reactflow@11.4.2
+     npm ERR!     node_modules/reactflow
+     npm ERR!       reactflow@"^11.1.2" from the root project
+     npm ERR!   10 more (@reactflow/controls, @reactflow/core, ...)
+     npm ERR!
+     npm ERR! Could not resolve dependency:
+     npm ERR! peer react@"^16.8.0" from @atlaskit/css-reset@6.3.19
+     npm ERR! node_modules/@atlaskit/css-reset
+     npm ERR!   @atlaskit/css-reset@"^6.0.1" from the root project
+     npm ERR!
+     npm ERR! Conflicting peer dependency: react@16.14.0
+     npm ERR! node_modules/react
+     npm ERR!   peer react@"^16.8.0" from @atlaskit/css-reset@6.3.19
+     npm ERR!   node_modules/@atlaskit/css-reset
+     npm ERR!     @atlaskit/css-reset@"^6.0.1" from the root project
+     npm ERR!
+     npm ERR! Fix the upstream dependency conflict, or retry
+     npm ERR! this command with --force or --legacy-peer-deps
+     npm ERR! to accept an incorrect (and potentially broken) dependency resolution.
+     npm ERR!
+     npm ERR!
+     npm ERR! For a full report see:
+     npm ERR! C:\Users\danbi\AppData\Local\npm-cache\_logs\2023-01-24T19_43_35_764Z-eresolve-report.txt
+
+     npm ERR! A complete log of this run can be found in:
+     npm ERR!     C:\Users\danbi\AppData\Local\npm-cache\_logs\2023-01-24T19_43_35_764Z-debug-0.log`
+* __WOW__
+* `$ (cd ../../; npm install --legacy-peer-deps)
+     changed 8 packages, and audited 136 packages in 5s`
+* 
